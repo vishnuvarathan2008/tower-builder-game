@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tower Builder Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="brick-bg-left"></div>
+  <div id="brick-bg-right"></div>
+  <div id="gameContainer">
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+    <div id="ui">
+      <div id="floor">1F</div>
+      <div id="scorePanel">Score <span id="scoreVal">0</span></div>
+      <div id="livesPanel"></div>
+    </div>
+    <div id="gameOver">
+      <h2>Game Over!</h2>
+      <p>Final Score: <span id="finalScore">0</span></p>
+      <button id="restartBtn">Restart</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+

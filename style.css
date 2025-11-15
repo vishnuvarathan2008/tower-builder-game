@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  background: #ce5836;
+  overflow: hidden;
+  position: relative;
+}
+
+#brick-bg-left, #brick-bg-right {
+  position: fixed;
+  top: 0;
+  width: 300px;
+  height: 100vh;
+  background:
+    linear-gradient(90deg, #c44023 0 32px, #b0331f 32px 40px),
+    linear-gradient(180deg, transparent 39px, #b0331f 40px 41px, transparent 41px);
+  background-size: 72px 40px;
+  z-index: 1;
+}
+#brick-bg-left { left: 0; }
+#brick-bg-right { right: 0; }
+
+#gameContainer {
+  position: absolute;
+  left: 50%; top: 0;
+  transform: translateX(-50%);
+  width: 400px;
+  height: 600px;
+  background: linear-gradient(to top, #cef2fd, #77d1f7 80%);
+  border-left: 8px solid #ad3119;
+  border-right: 8px solid #ad3119;
+  box-shadow: 0 0 12px #8a1800;
+  z-index: 2;
+  overflow: hidden;
+}
+
+#gameCanvas {
+  display: block;
+  margin: 0 auto;
+  background: transparent;
+  z-index: 2;
+}
+
+#ui {
+  position: absolute;
+  width: 400px;
+  pointer-events: none;
+  z-index: 3;
+  left: 0; top: 0;
+}
+
+#floor {
+  position: absolute;
+  top: 15px; left: 18px;
+  font-family: Arial, sans-serif;
+  font-size: 46px;
+  color: #ffae35;
+  text-shadow: 2px 2px #fff;
+  font-weight: bold;
+}
+#scorePanel {
+  position: absolute;
+  top: 18px; right: 86px;
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  color: #fff;
+  background: rgba(80,120,160,0.65);
+  border-radius: 12px;
+  padding: 4px 15px;
+  box-shadow: 0 2px 5px #aaa;
+}
+#livesPanel {
+  position: absolute;
+  top: 18px; right: 18px;
+  font-size: 26px;
+}
+
+#gameOver {
+  display: none;
+  position: absolute;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(30,30,30,0.85);
+  color: #fff;
+  z-index: 9;
+  text-align: center;
+  padding-top: 200px;
+}
+#gameOver h2 { font-size: 40px; margin: 0 0 12px 0; }
+#gameOver p { font-size: 24px; }
+#restartBtn {
+  padding: 12px 32px;
+  border: none;
+  border-radius: 6px;
+  background: #198cff;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 20px;
+}
